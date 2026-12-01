@@ -26,8 +26,9 @@ TOOL USED
 3. Reviewed security controls: confirmed Block Public Access, checked default encryption and reviewed the bucket policy.
 4. Uploaded a file: created sample.txt (dummy text only) and uploaded it to the bucket.
 5. Tested for public access: opened the file's Object URL in an Incognito window, logged out of AWS.
+
+
     SECURITY CONTROLS APPLIED
-   Security Controls Applied
 Control	Status
 Block all public access	On
 Default encryption	SSE-S3 (AES-256)
