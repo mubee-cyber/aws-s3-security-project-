@@ -28,11 +28,6 @@ TOOL USED
 5. Tested for public access: opened the file's Object URL in an Incognito window, logged out of AWS.
 
 
-    SECURITY CONTROLS APPLIED
-Control	 Status
-Block all public access	On
-Default encryption	SSE-S3 (AES-256)
-Bucket policy	None attached (no access granted beyond my own account)
-Public access test	Passed: AccessDenied
+
 Uploaded a file: created sample.txt (dummy text only) and uploaded it to the bucket.
 Tested for public access: opened the file's Object URL in an Incognito window, logged out of AWS.
