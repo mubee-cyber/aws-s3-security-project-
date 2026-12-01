@@ -29,7 +29,7 @@ TOOL USED
 
 
     SECURITY CONTROLS APPLIED
-Control	Status
+Control	 Status
 Block all public access	On
 Default encryption	SSE-S3 (AES-256)
 Bucket policy	None attached (no access granted beyond my own account)
