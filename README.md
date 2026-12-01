@@ -21,8 +21,9 @@ TOOL USED
 - Git hub
 
    IMPLEMENTATION STEPS 
-AWS account setup: created an AWS account, logged in to the Management Console and located Amazon S3.
-Created the bucket: esosa-secure-docs-2026 in eu-north-1, with Block all public access left on.
-Reviewed security controls: confirmed Block Public Access, checked default encryption and reviewed the bucket policy.
+AWS account setup:
+1. Created an AWS account, logged in to the Management Console and located Amazon S3.
+2. Created the bucket: esosa-secure-docs-2026 in eu-north-1, with Block all public access left on.3
+3. Reviewed security controls: confirmed Block Public Access, checked default encryption and reviewed the bucket policy.
 Uploaded a file: created sample.txt (dummy text only) and uploaded it to the bucket.
 Tested for public access: opened the file's Object URL in an Incognito window, logged out of AWS.
